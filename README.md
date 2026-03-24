@@ -1,0 +1,2 @@
+# practica1-github
+HOLA ESTA ES MI PRIMER REPOITORIO EN GITHUB!
